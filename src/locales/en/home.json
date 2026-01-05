@@ -1,0 +1,241 @@
+{
+    "navbar": {
+        "logo": {
+            "name": "Binaa",
+            "subtitle": "Engineering Consultancy"
+        },
+        "links": [
+            {
+                "label": "Home",
+                "href": "#home"
+            },
+            {
+                "label": "Services",
+                "href": "#services"
+            },
+            {
+                "label": "Projects",
+                "href": "#projects"
+            },
+            {
+                "label": "Blog",
+                "href": "#blog"
+            },
+            {
+                "label": "About",
+                "href": "#about"
+            }
+        ],
+        "cta": "Start Your Project",
+        "languageToggle": "Switch Language"
+    },
+    "hero": {
+        "badge": "We're Always With You - 24/7 Support Available",
+        "title": "Building Your <gradient>Engineering Future</gradient><br/>With Creativity and Professionalism",
+        "description": "We are a specialized engineering company providing innovative and integrated solutions for your projects, helping you turn your ideas into reality with the highest standards of quality and professionalism.",
+        "buttons": {
+            "primary": "Free Consultation",
+            "secondary": "Learn More"
+        }
+    },
+    "about": {
+        "badge": "Why Afaq Engineering",
+        "title": "Engineering Precision<br/><gradient>With Artistic Touch</gradient>",
+        "description": "We don't just provide engineering services; we build long-term partnerships with our clients. We use the latest technologies and sustainable practices to ensure your vision is realized with the highest quality standards.",
+        "features": [
+            {
+                "title": "BIM Precision",
+                "description": "We use Building Information Modeling (BIM) technology to ensure high accuracy in design, reduce errors, and save costs."
+            },
+            {
+                "title": "Green Sustainability",
+                "description": "We adhere to green building and sustainability standards to design environmentally friendly projects that achieve energy efficiency."
+            },
+            {
+                "title": "Professional Management",
+                "description": "A specialized project management team ensures your project is delivered on time with the highest quality standards and commitment."
+            }
+        ]
+    },
+    "services": {
+        "badge": "Our Services",
+        "title": "<gradient>Comprehensive</gradient> Engineering Solutions",
+        "description": "We offer a complete package of engineering services covering all your needs, from design to implementation, with supervision at every stage.",
+        "items": [
+            {
+                "title": "Architectural Design",
+                "description": "Innovative architectural designs combining beauty and functionality with sustainability and efficiency."
+            },
+            {
+                "title": "Interior Design",
+                "description": "Modern interior designs reflecting your taste and meeting your needs with attention to the finest details."
+            },
+            {
+                "title": "Structural Engineering",
+                "description": "Advanced structural solutions ensuring safety and durability using the latest engineering technologies."
+            },
+            {
+                "title": "Landscape Design",
+                "description": "Design and coordination of beautiful and sustainable green spaces adding aesthetic value to your project."
+            },
+            {
+                "title": "Project Management",
+                "description": "Comprehensive professional project management from planning to delivery with quality assurance and deadline commitment."
+            },
+            {
+                "title": "Licensing Preparation",
+                "description": "We help you prepare and arrange all necessary licenses and approvals for your project with ease."
+            }
+        ],
+        "cta": {
+            "text": "Have a project in mind? Let us help you turn it into reality",
+            "button": "Talk to Our Experts"
+        }
+    },
+    "projects": {
+        "badge": "Portfolio",
+        "title": "Our <gradient>Footprints</gradient> on the Horizon",
+        "description": "We take pride in our distinguished engineering projects that combine creativity and functionality. Each project reflects our commitment to quality and innovation.",
+        "items": [
+            {
+                "title": "Financial Intelligence Tower",
+                "category": "Architectural Design"
+            },
+            {
+                "title": "Modern Coastal Villa",
+                "category": "Residential Villas"
+            },
+            {
+                "title": "Smart Ministries Complex",
+                "category": "Government Buildings"
+            }
+        ],
+        "cta": "View All Projects",
+        "badge_featured": "Featured Project",
+        "viewDetails": "View Details"
+    },
+    "faq": {
+        "badge": "FAQ",
+        "title": "<gradient>Frequently</gradient> Asked Questions",
+        "description": "Comprehensive answers to the most common questions about our engineering services and projects. Didn't find an answer to your question? Contact us directly.",
+        "items": [
+            {
+                "question": "What engineering services does Afaq Engineering provide?",
+                "answer": "We offer a comprehensive range of engineering services including: architectural design, interior design, structural engineering, landscape design, project management, and licensing preparation. We work on all types of projects from residential villas to commercial and government buildings."
+            },
+            {
+                "question": "How long does it take to complete an engineering project?",
+                "answer": "The duration varies depending on the size and type of project. Small projects (residential villas) take 3-6 months, while large projects (commercial buildings) may take 8-18 months. We provide a detailed timeline before starting each project with guaranteed deadline commitment."
+            },
+            {
+                "question": "Do you provide a warranty on completed engineering work?",
+                "answer": "Yes, we provide a comprehensive warranty on all our engineering work ranging from 1-5 years depending on the service type. We adhere to the highest international quality standards and use certified building materials. We also offer periodic maintenance service after delivery."
+            },
+            {
+                "question": "What is the cost of engineering services?",
+                "answer": "The cost varies depending on the type of service, project size, and requirements. We offer competitive and customized pricing for each project. You can get a free consultation and detailed quote after discussing your needs and project requirements with our team."
+            },
+            {
+                "question": "Do you work on small or large projects only?",
+                "answer": "We work on all types of projects regardless of size. Whether your project is a small residential villa or a large commercial complex, we provide the same level of professionalism and quality. We believe every project deserves full attention and care."
+            },
+            {
+                "question": "How can I start my project with Afaq Engineering?",
+                "answer": "Getting started with us is easy and simple! Contact us via phone, email, or contact form, and we'll schedule a free consultation. During the consultation, we'll discuss your vision and requirements, and provide you with a detailed action plan including timeline and comprehensive quote."
+            }
+        ],
+        "cta": {
+            "text": "Have another question? Our team is ready to help",
+            "button": "Contact Us Now"
+        }
+    },
+    "contact": {
+        "badge": "Contact Us",
+        "title": "Start <gradient>Your Project Now</gradient>",
+        "description": "Have an engineering project? Or looking for consultation? We're here to help. Contact us now and get a free consultation.",
+        "info": {
+            "email": {
+                "label": "Email",
+                "value": "info@afaq-eng.com"
+            },
+            "phone": {
+                "label": "Phone Number",
+                "value": "+966 11 234 5678"
+            }
+        },
+        "form": {
+            "name": {
+                "label": "Full Name",
+                "placeholder": "Your name here"
+            },
+            "phone": {
+                "label": "Phone Number",
+                "placeholder": "+966xxxxxxxx"
+            },
+            "email": {
+                "label": "Email",
+                "placeholder": "example@email.com"
+            },
+            "serviceType": {
+                "label": "Required Service Type",
+                "placeholder": "Select service type",
+                "options": [
+                    "Architectural Design",
+                    "Interior Design",
+                    "Structural Engineering",
+                    "Landscape Design",
+                    "Project Management",
+                    "Licensing Preparation"
+                ]
+            },
+            "projectDetails": {
+                "label": "Required Details",
+                "placeholder": "Tell us about your project..."
+            },
+            "submit": "Submit Request"
+        }
+    },
+    "footer": {
+        "description": "A leading engineering company specialized in providing innovative and integrated solutions for all types of engineering projects. We always strive to achieve customer satisfaction through quality and professionalism.",
+        "copyright": "© {{year}} Afaq Engineering. All rights reserved.",
+        "newsletter": {
+            "title": "Subscribe to Our Newsletter",
+            "description": "Get the latest news and exclusive offers directly in your inbox",
+            "placeholder": "Enter your email",
+            "button": "Subscribe"
+        },
+        "sections": {
+            "company": {
+                "title": "Company",
+                "links": {
+                    "about": "About Us",
+                    "services": "Our Services",
+                    "projects": "Our Projects",
+                    "contact": "Contact Us"
+                }
+            },
+            "services": {
+                "title": "Services",
+                "links": {
+                    "architectural": "Architectural Design",
+                    "civil": "Civil Engineering",
+                    "management": "Project Management",
+                    "consulting": "Engineering Consultancy"
+                }
+            },
+            "support": {
+                "title": "Support",
+                "links": {
+                    "faq": "FAQ",
+                    "privacy": "Privacy Policy",
+                    "terms": "Terms & Conditions",
+                    "help": "Help"
+                }
+            }
+        },
+        "bottom": {
+            "privacy": "Privacy Policy",
+            "terms": "Terms & Conditions"
+        }
+    }
+}
