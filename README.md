@@ -11,9 +11,9 @@
 
 **Modern engineering consultancy website with bilingual support (Arabic/English)**
 
-</div>
+[Live Demo](https://enco-iota.vercel.app/) • [GitHub Repository](https://github.com/MohamedFadl2344/enco.git)
 
----
+</div>
 
 ## Key Features
 
@@ -24,16 +24,12 @@
 - **SEO Ready** - Optimized metadata, semantic HTML
 - **Accessible** - WCAG compliant, reduced motion support
 
----
-
 ## Tech Stack
 
 ```
 Next.js 16 (Turbopack)  •  React 19  •  TypeScript  •  Tailwind CSS
 Zustand  •  Custom i18n  •  CSS Animations  •  Intersection Observer
 ```
-
----
 
 ## Project Structure
 
@@ -47,8 +43,6 @@ src/
 ├── i18n/                  # Translation system
 └── locales/               # ar/en translation files
 ```
-
----
 
 ## Quick Start
 
@@ -65,8 +59,6 @@ npm start
 ```
 
 Open [http://localhost:3000](http://localhost:3000)
-
----
 
 ## Architecture
 
@@ -94,8 +86,6 @@ graph LR
     O --> P[CSS Animations]
 ```
 
----
-
 ## Internationalization System
 
 Custom lightweight i18n implementation with:
@@ -109,8 +99,6 @@ Custom lightweight i18n implementation with:
 const { t, language } = useTranslation('home');
 <h1>{t('hero.title')}</h1>
 ```
-
----
 
 ## Animation System
 
@@ -126,8 +114,6 @@ const { ref, shouldAnimate } = useScrollAnimation();
 <div ref={ref} className={shouldAnimate ? 'fade-in-up' : 'opacity-0'}>
 ```
 
----
-
 ## Performance Metrics
 
 - Lighthouse Score: 95+
@@ -135,16 +121,6 @@ const { ref, shouldAnimate } = useScrollAnimation();
 - WebP images with lazy loading
 - Code splitting per route
 - Fast page loads
-
----
-
-## Documentation
-
-- **[NEXTJS_FEATURES.md](./NEXTJS_FEATURES.md)** - Next.js features guide
-- **[I18N_GUIDE.md](./.gemini/...)** - Translation system documentation
-- **[walkthrough.md](./.gemini/...)** - Detailed project walkthrough
-
----
 
 ## Customization
 
@@ -156,8 +132,6 @@ const { ref, shouldAnimate } = useScrollAnimation();
 }
 ```
 
----
-
 ## Available Commands
 
 | Command | Description |
@@ -167,12 +141,10 @@ const { ref, shouldAnimate } = useScrollAnimation();
 | `npm start` | Start production server |
 | `npm run lint` | Run ESLint |
 
----
-
 <div align="center">
 
 **Built for Binaa Engineering Consultancy**
 
-[Live Demo](#) • [Documentation](./NEXTJS_FEATURES.md)
+[Live Demo](https://enco-iota.vercel.app/) • [GitHub](https://github.com/MohamedFadl2344/enco.git)
 
 </div>
