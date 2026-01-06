@@ -30,14 +30,14 @@ export default function FooterLinks() {
     return (
         <>
             {Object.values(footerLinks).map((section, index) => (
-                <div key={index}>
-                    <h3 className="text-white font-bold text-lg mb-4">{t(section.titleKey)}</h3>
-                    <ul className="space-y-3">
+                <div key={index} className="text-center md:text-right">
+                    <h3 className="text-white font-bold text-base md:text-lg mb-3 md:mb-4">{t(section.titleKey)}</h3>
+                    <ul className="space-y-2 md:space-y-3">
                         {section.links.map((link, linkIndex) => (
                             <li key={linkIndex}>
                                 <a
                                     href={link.href}
-                                    className="text-gray-400 hover:text-amber-500 transition-colors duration-300"
+                                    className="text-gray-400 hover:text-amber-500 transition-colors duration-300 text-sm md:text-base"
                                 >
                                     {t(link.labelKey)}
                                 </a>
