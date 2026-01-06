@@ -132,7 +132,7 @@
   @keyframes fadeInUp {
     from {
       opacity: 0;
-      transform: translateY(20px);
+      transform: translateY(30px);
     }
 
     to {
@@ -165,63 +165,66 @@
     }
   }
 
+  /* Base animation classes - visible by default */
   .animate-in {
-    opacity: 0;
-    animation: fadeInUp 0.4s ease-out forwards;
+    animation: fadeInUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   }
 
   .scroll-animate-in {
-    opacity: 0;
-    animation: fadeInUp 0.5s ease-out forwards;
+    animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   }
 
   .fade-in {
-    opacity: 0;
-    animation: fadeIn 0.3s ease-out forwards;
+    animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   }
 
   .fade-in-up {
-    opacity: 0;
-    animation: fadeInUp 0.4s ease-out forwards;
+    animation: fadeInUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   }
 
   .fade-in-down {
-    opacity: 0;
-    animation: fadeInDown 0.4s ease-out forwards;
+    animation: fadeInDown 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   }
 
   .scale-in {
-    opacity: 0;
-    animation: scaleIn 0.3s ease-out forwards;
+    animation: scaleIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   }
 
+  /* Stagger animation - starts hidden, animates when triggered */
   .stagger-item {
     opacity: 0;
-    animation: fadeInUp 0.4s ease-out forwards;
+    transform: translateY(30px);
+    animation: fadeInUp 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   }
 
   .stagger-item:nth-child(1) {
-    animation-delay: 0.05s;
-  }
-
-  .stagger-item:nth-child(2) {
-    animation-delay: 0.1s;
-  }
-
-  .stagger-item:nth-child(3) {
     animation-delay: 0.15s;
   }
 
+  .stagger-item:nth-child(2) {
+    animation-delay: 0.3s;
+  }
+
+  .stagger-item:nth-child(3) {
+    animation-delay: 0.45s;
+  }
+
   .stagger-item:nth-child(4) {
-    animation-delay: 0.2s;
+    animation-delay: 0.6s;
   }
 
   .stagger-item:nth-child(5) {
-    animation-delay: 0.25s;
+    animation-delay: 0.75s;
   }
 
   .stagger-item:nth-child(6) {
-    animation-delay: 0.3s;
+    animation-delay: 0.9s;
+  }
+
+  /* Hidden state for elements waiting to animate */
+  .animate-hidden {
+    opacity: 0;
+    transform: translateY(30px);
   }
 
   /* Custom Scrollbar for Mobile Sidebar */

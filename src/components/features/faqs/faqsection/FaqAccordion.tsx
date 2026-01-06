@@ -41,7 +41,7 @@ export default function FaqAccordion() {
                 {translations.faq?.items?.map((faq: any, index: number) => (
                     <div
                         key={index}
-                        className={`bg-slate-900/50 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-amber-500/50 transition-all duration-300 ${shouldAnimate ? 'stagger-item' : 'opacity-0'}`}
+                        className={`bg-slate-900/50 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-amber-500/50 transition-all duration-300 ${shouldAnimate ? 'stagger-item' : 'animate-hidden'}`}
                     >
                         <button
                             onClick={() => toggleFaq(index)}

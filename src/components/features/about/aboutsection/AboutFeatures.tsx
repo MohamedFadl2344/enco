@@ -47,7 +47,7 @@ export default function AboutFeatures() {
                     return (
                         <div
                             key={index}
-                            className={`relative bg-gradient-to-b from-slate-900/60 to-slate-900/40 backdrop-blur-sm border border-white/5 rounded-2xl p-8 min-h-[280px] hover:border-amber-500/30 transition-all duration-300 group ${shouldAnimate ? 'stagger-item' : 'opacity-0'}`}
+                            className={`relative bg-gradient-to-b from-slate-900/60 to-slate-900/40 backdrop-blur-sm border border-white/5 rounded-2xl p-8 min-h-[280px] hover:border-amber-500/30 transition-all duration-300 group ${shouldAnimate ? 'stagger-item' : 'animate-hidden'}`}
                         >
                             <div className="absolute top-6 right-6">
                                 <div className="w-12 h-12 bg-gradient-to-br from-amber-500 to-amber-600 rounded-xl flex items-center justify-center shadow-lg shadow-amber-500/20 group-hover:scale-110 transition-transform duration-300">

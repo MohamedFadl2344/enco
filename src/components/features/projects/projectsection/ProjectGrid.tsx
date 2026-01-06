@@ -46,7 +46,7 @@ export default function ProjectGrid() {
                 {translations.projects?.items?.map((project: any, index: number) => (
                     <div
                         key={index}
-                        className={`group relative overflow-hidden rounded-2xl bg-slate-900/50 border border-white/10 hover:border-amber-500/50 transition-all duration-300 ${shouldAnimate ? 'stagger-item' : 'opacity-0'}`}
+                        className={`group relative overflow-hidden rounded-2xl bg-slate-900/50 border border-white/10 hover:border-amber-500/50 transition-all duration-300 ${shouldAnimate ? 'stagger-item' : 'animate-hidden'}`}
                     >
                         <div className="relative aspect-[4/3] overflow-hidden">
                             <Image
